@@ -208,9 +208,9 @@
             employees = JSON.parse(storedEmps);
         } else {
             employees = [
-                { id: "emp1", name: "Ahmad bin Ali", position: "Farm Supervisor", createdAt: new Date().toISOString() },
-                { id: "emp2", name: "Siti Aishah", position: "Harvesting Manager", createdAt: new Date().toISOString() },
-                { id: "emp3", name: "Mohammad Faiz", position: "Field Worker", createdAt: new Date().toISOString() }
+                { id: "emp1", name: "Tan Cik Rong", position: "Farm Supervisor", createdAt: new Date().toISOString() },
+                { id: "emp2", name: "Sanjeev Shanmugam", position: "Intern", createdAt: new Date().toISOString() },
+                { id: "emp3", name: "Nazirul Mubin Bin Rohani", position: "Intern", createdAt: new Date().toISOString() }
             ];
             saveEmployees();
         }
@@ -240,9 +240,9 @@
         if(!users) {
             const defaultUsers = {
                 "admin": { id: "admin1", name: "Farm Manager", password: "admin123", role: "admin" },
-                "ahmad": { id: "emp1", name: "Ahmad bin Ali", password: "emp123", role: "employee", employeeId: "emp1" },
-                "siti": { id: "emp2", name: "Siti Aishah", password: "emp123", role: "employee", employeeId: "emp2" },
-                "faiz": { id: "emp3", name: "Mohammad Faiz", password: "emp123", role: "employee", employeeId: "emp3" }
+                "Tan": { id: "emp1", name: "Tan Cik Rong", password: "0163320529", role: "employee", employeeId: "emp1" },
+                "Sanjeev": { id: "emp2", name: "Sanjeev Shanmugam", password: "0194272311", role: "employee", employeeId: "emp2" },
+                "Mubin": { id: "emp3", name: "Nazirul Mubin bin Rohani", password: "0147866096", role: "employee", employeeId: "emp3" }
             };
             localStorage.setItem(STORAGE_USERS, JSON.stringify(defaultUsers));
         }
